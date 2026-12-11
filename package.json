@@ -1,0 +1,19 @@
+{
+  "name": "asymetric-encryption-poc",
+  "version": "0.0.1",
+  "description": "A POC demonstrating the usage of asymetric encryption.",
+  "keywords": [
+    "cryptography",
+    "nodejs",
+    "asymetric-encryption",
+    "poc",
+    "javascript"
+  ],
+  "license": "ISC",
+  "author": "Gaurav Sahitya",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
